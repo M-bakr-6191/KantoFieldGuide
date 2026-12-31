@@ -8,10 +8,6 @@ A SwiftUI Pokédex for exploring Kanto Pokémon. Browse Pokémon entries, open d
 | :---: | :---: | :---: |
 | <img src="media/ContentView.png" width="240" alt="Pokédex home screen" /> | <img src="media/Pokyinfo.png" width="240" alt="Bulbasaur detail screen" /> | <img src="media/Favorites.png" width="240" alt="Favorites grid screen" /> |
 
-### Pokémon detail
-
-![Pikachu detail screen with the favorite button](media/favorite-button.png)
-
 ## Favorite button animation
 
 ![Poké Ball favorite button animation](media/favorite-button-animation.gif)
