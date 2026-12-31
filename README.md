@@ -1,9 +1,11 @@
 # Kanto Field Guide
 
-A SwiftUI Pokédex with Pokémon detail screens, persistent favorites, and an animated Poké Ball save button.
+A SwiftUI Pokédex for exploring Kanto Pokémon. Browse Pokémon entries, open detail pages with types and base stats, and save favorites that stay saved between launches.
 
-## Favorite button
+## App screenshot
 
 ![Pikachu detail screen with the favorite button](media/favorite-button.png)
 
-[Watch the favorite button animation](media/favorite-button-animation.mp4)
+## Favorite button animation
+
+![Looping video preview of the Poké Ball favorite animation](media/favorite-button-animation.gif)
